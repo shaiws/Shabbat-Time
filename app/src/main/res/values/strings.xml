@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Shabbat Time</string>
+    <string name="title_times">Shabbat &amp; Holiday Times</string>
+    <string name="settings">Settings</string>
+    <string name="selected_city">Selected City:</string>
+    <string name="refresh_times">Refresh times</string>
+    <string name="offline_cache_msg">Offline: Showing cached times.</string>
+    <string name="location">Location</string>
+    <string name="change_city">Change city</string>
+    <string name="error">Error</string>
+    <string name="alert_service">Candle Lighting Alerts</string>
+    <string name="alert_permission_desc">Never miss candle lighting time! Enable notification alerts.</string>
+    <string name="enable">Enable</string>
+    <string name="upcoming_events">Upcoming Shabbat &amp; Holidays</string>
+    <string name="shabbat_active">Shabbat is Active! Ends in %1$s</string>
+    <string name="week_concluded">Week concluded. Preparing for next Shabbat...</string>
+    <string name="shabbat_starts_days">Shabbat starts in %1$d days, %2$s</string>
+    <string name="shabbat_starts_hours">Shabbat starts in %1$s</string>
+    <string name="israel">ISRAEL</string>
+    <string name="candle_lighting">CANDLE LIGHTING</string>
+    <string name="havdalah">HAVDALAH</string>
+    <string name="saturday_night">Saturday night</string>
+    <string name="city_custom">CITY CUSTOM</string>
+    <string name="custom_offset_suffix">custom</string>
+    <string name="alerts_ahead">Alert %1$dm before Shabbat</string>
+    <string name="ring_offset">Ring offset ahead of Shabbat:</string>
+    <string name="select_city">Select City</string>
+    <string name="close">Close</string>
+    <string name="no_events">No upcoming events found. Tap refresh to load.</string>
+    
+    <string name="theme_sys">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="lang_sys">System</string>
+    <string name="lang_en">English</string>
+    <string name="lang_he">Hebrew</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="theme_selection">Theme</string>
+    <string name="language_selection">Language</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">כניסת שבת</string>
+    <string name="title_times">זמני שבת וימי חג</string>
+    <string name="settings">הגדרות</string>
+    <string name="selected_city">עיר נבחרת:</string>
+    <string name="refresh_times">רענן זמנים</string>
+    <string name="offline_cache_msg">לא מקוון: מציג זמנים שמורים.</string>
+    <string name="location">מיקום</string>
+    <string name="change_city">שנה עיר</string>
+    <string name="error">שגיאה</string>
+    <string name="alert_service">התראות הדלקת נרות</string>
+    <string name="alert_permission_desc">הפעל התראות כדי לא לפספס את זמן הדלקת נרות!</string>
+    <string name="enable">הפעל</string>
+    <string name="upcoming_events">לוח זמנים וימי חג קרובים</string>
+    <string name="shabbat_active">שבת פעילה! מסתיימת בעוד %1$s</string>
+    <string name="week_concluded">השבוע הסתיים. מתכונן לשבת הבאה...</string>
+    <string name="shabbat_starts_days">שבת נכנסת בעוד %1$d ימים, %2$s</string>
+    <string name="shabbat_starts_hours">שבת נכנסת בעוד %1$s</string>
+    <string name="israel">ישראל</string>
+    <string name="candle_lighting">הדלקת נרות</string>
+    <string name="havdalah">הבדלה</string>
+    <string name="saturday_night">מוצאי שבת</string>
+    <string name="city_custom">מנהג העיר</string>
+    <string name="custom_offset_suffix">מנהג</string>
+    <string name="alerts_ahead">התראה %1$d דק׳ לפני שבת</string>
+    <string name="ring_offset">זמן התראה מראש:</string>
+    <string name="select_city">בחר עיר</string>
+    <string name="close">סגור</string>
+    <string name="no_events">אין אירועים קרובים זמינים. לחץ על רענון לטעינה.</string>
+
+    <string name="theme_sys">מערכת</string>
+    <string name="theme_light">בהיר</string>
+    <string name="theme_dark">כהה</string>
+    <string name="lang_sys">מערכת</string>
+    <string name="lang_en">אנגלית</string>
+    <string name="lang_he">עברית</string>
+
+    <string name="settings_title">הגדרות</string>
+    <string name="theme_selection">עיצוב מגמות</string>
+    <string name="language_selection">שפה</string>
+</resources>
